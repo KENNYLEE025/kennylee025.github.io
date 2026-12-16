@@ -399,12 +399,304 @@
             <div class="border-b border-slate-200 dark:border-editor-borderDark pb-4">
                 <h2 class="text-2xl font-bold font-mono tracking-wide uppercase flex items-center space-x-2">
                     <span class="w-3 h-3 bg-editor-cyan shadow-[0_0_6px_rgba(0,234,255,0.6)]"></span>
-                    <span>Individual Structural Engineering</span>
+                    <span>Individual Work</span>
                 </h2>
-                <p class="text-sm text-slate-500 mt-1">Detailed structural features, core engine implementation loops, and technical tool tracking.</p>
+                <p class="text-sm text-slate-500 mt-1">Game projects, engine tools, and graduate research.</p>
             </div>
 
             <div class="space-y-12">
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: SimpleMiner -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">SimpleMiner — Voxel Engine &amp; World Editor</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">Aug 2026–Present</p>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>Built a chunk-streamed voxel world. Background jobs handle terrain generation and chunk I/O, loads are prioritized by player distance, and visible-face mesh rebuilds are capped at two per frame.</li>
+                        <li>Used seeded, layered noise and climate parameters to determine biomes, surface materials, and vegetation placement.</li>
+                        <li>Built a dockable editor with world and selection viewports, shape brushes, and a block inspector. An independent selection camera lets designers preview edits before committing or reverting them.</li>
+                        <li>Added live clipboard previews with rotation, mirroring, and biome-based block replacement. XML schematic import and export preserves block variants and metadata.</li>
+                        <li>Implemented a 50-operation undo/redo history for block and biome edits with conflict detection and rollback on failed writes.</li>
+                    </ul>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">DirectX 11</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Dear ImGui</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">XML</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Perforce (P4V)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">World Systems</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Chunk Streaming</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Background Jobs</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Seeded Terrain</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Climate-Based Biomes</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Editor Tools</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Dockable Viewports</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Shape Brushes</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Clipboard Transforms</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">XML Schematics</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Undo/Redo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: Graduate Thesis -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Graduate Thesis — Non-Destructive Voxel Editing</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">SMU Guildhall</p>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>My thesis explores how level designers can use procedural brushes and previews to edit large voxel structures in an isolated workspace. Designers can review or discard changes before committing them to the world.</li>
+                        <li>The evaluation plan compares direct editing with the workspace and brush workflow in guided authoring tasks. It measures brush and preview latency, chunk mesh rebuild time, and undo/redo memory as edit sizes increase.</li>
+                    </ul>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Research Focus</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Isolated Editing Workspace</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Procedural Brushes</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Edit Previews</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Reversible Operations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: Doomenstein -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Doomenstein</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">3D First-Person Shooter · Jan–May 2026</p>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>Built a 3D first-person shooter with XML- and image-driven maps, raycasts, collision tests, and toggleable debug movement for both the free camera and possessed actors.</li>
+                        <li>Implemented enemy AI, data-driven spawning, actor handles, debug possession, and projectile firing. Replaced debug actors with animated billboard sprites and added positional audio and local split-screen multiplayer.</li>
+                        <li>Generated elevation and biome maps from images and added configurable enemy counts, elimination objectives, a skybox, and a persistent top-10 leaderboard.</li>
+                    </ul>
+
+                    <div class="space-y-2">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/Doomenstein_2.gif" alt="Doomenstein Gameplay Frame Capture 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/Doomenstein_1.png" alt="Raycast / Diagnostics Flow" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Custom Game Engine</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Visual Studio 2022</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">XML</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Perforce (P4V)</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">DirectX 11</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">World &amp; Rendering</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">XML and Image-Driven Maps</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Billboard Sprite Animation</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Image-Based Biomes</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Skybox</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Gameplay &amp; Debugging</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Actor Handles</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Enemy AI</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Raycasts and Collision</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Split-Screen Multiplayer</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">3D Positional Audio</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Objectives and Leaderboard</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: Starship -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Starship</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">2D Space Shooter · Aug–Oct 2025</p>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>Built a 2D space shooter with ship movement, asteroid spawning, projectiles, physics, and collisions. Implemented entity management and debugging tools without the STL or external libraries.</li>
+                        <li>Added controller support, enemy AI, wave progression, and an attract mode. Polished the game with audio, visual feedback, and screen shake.</li>
+                    </ul>
+
+                    <div class="space-y-2">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/Starship_2.gif" alt="Starship Vector Layout Capture 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/Starship_1.png" alt="Firing Analytics Log" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Custom Game Engine</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Visual Studio 2022</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Perforce (P4V)</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">OpenGL</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Gameplay</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Entity Management</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Physics and Collision</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Enemy AI</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Wave Progression</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Controls &amp; Polish</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Controller Support</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Attract Mode</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Audio and Screen Shake</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Debug Tools</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: QuantumParkour -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">QuantumParkour — Minecraft Server Plugin</h3>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>Developed a server-side plugin for creating parkour levels, tracking checkpoints and player statistics, and triggering events from blocks. Added configuration, debugging tools, and database-backed persistence.</li>
+                        <li>Used Gradle to package versioned JARs and GitHub Actions to compile the plugin, run validation tests, and publish build artifacts.</li>
+                        <li>Documented installation, configuration, database setup, commands, troubleshooting, and contribution workflows.</li>
+                    </ul>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Java</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Gradle</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Bukkit/Paper API</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">SQL</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">GitHub Actions</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Server Systems</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Checkpoint Progression</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Block Events</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Player Statistics</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Database Persistence</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Build &amp; Deployment</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Versioned JARs</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Automated Validation</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Build Artifacts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: General Visual Test -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">In-Engine Debugging &amp; Geometry Tools</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">Oct 2025–Present</p>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>Built interactive visual tests for nearest-point queries, convex polygon checks, and raycast intersections in a custom C++ engine. The tools let developers manipulate geometry, inspect numerical results, and validate edge cases in real time.</li>
+                        <li>Developed reusable sprite sheet and animation systems, bitmap-font text layout with shrink-to-fit and overflow handling, and tile-based heatmaps.</li>
+                    </ul>
+
+                    <div class="space-y-2">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/GVT_2.png" alt="General Visual Tests Layout Capture 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/GVT_1.png" alt="Buffer Swapping Diagnostics" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Custom Game Engine</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Visual Studio 2022</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Perforce (P4V)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Geometry Tests</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Nearest-Point Queries</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Convex Polygon Tests</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Raycast Intersections</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Rendering &amp; UI</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Sprite Sheets and Animation</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Bitmap Fonts</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Text Layout</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Tile-Based Heatmaps</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
                 <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
                 <!-- Project Card: GeoDash -->
@@ -496,302 +788,6 @@
                     </div>
                 </div>
 
-                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-                <!-- Project Card: Doomenstein -->
-                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
-                    <div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Doomenstein</h3>
-                        <p class="text-sm font-mono text-slate-400 mt-1">Doomenstein: 3D First-Person Shooter Custom Engine</p>
-                    </div>
-
-                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        A 3D first-person shooter inspired by classic games such as Doom and Wolfenstein 3D, built from the ground up in a custom C++ 
-                        and DirectX 11 engine. Designed and implemented data-driven maps, actor management, enemy AI, raycast weapons, collision detection, 
-                        billboarded sprite animation, local split-screen multiplayer, 3D positional audio, objectives, and persistent leaderboards to support 
-                        a complete gameplay loop while expanding the engine’s rendering and gameplay capabilities.
-                    </p>
-
-                    <div class="space-y-2">
-                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/Doomenstein_2.gif" alt="Doomenstein Gameplay Frame Capture 1" class="w-full h-full object-cover">
-                            </div>
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/Doomenstein_1.png" alt="Raycast / Diagnostics Flow" class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Grouped Categorized Recruiter Chips -->
-                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Tech
-                                Stack
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Custom
-                                    C++ Engine
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">DirectX11</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    XML
-                                    Data-Driven Maps
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Perforce
-                                    (P4V)
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Rendering &
-                                World Systems
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Indexed
-                                    Mesh Rendering
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    VertexPCUTBN
-                                    Pipeline
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Billboarded
-                                    Sprite Actors
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Skybox
-                                    Atlas Mapping
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Image-Based
-                                    Biomes
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Gameplay &
-                                Debug Systems
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Actor
-                                    Handles
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Enemy
-                                    AI Controllers
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Raycast
-                                    Collision Tests
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Split-Screen
-                                    Multiplayer
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    3D
-                                    Spatial Audio
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Objectives
-                                    & Leaderboards
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-                <!-- Project Card: Starship -->
-                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
-                    <div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Starship</h3>
-                        <p class="text-sm font-mono text-slate-400 mt-1">Starship: 2D Vector Space Arcade Custom Engine</p>
-                    </div>
-
-                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                       A 2D arcade shooter inspired by classic vector-based space games, built from the ground up as an early project in a custom C++ engine. Designed and implemented player movement, 
-                        projectile combat, enemy spawning, screen wrapping, collision detection and response, procedural shape rendering, sprite-sheet animation, bitmap text, and real-time debug tools 
-                        to establish reusable engine systems while testing responsive controls and moment-to-moment gameplay.
-
-                    <div class="space-y-2">
-                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/Starship_2.gif" alt="Starship Vector Layout Capture 1" class="w-full h-full object-cover">
-                            </div>
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/Starship_1.png" alt="Firing Analytics Log" class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Grouped Categorized Recruiter Chips -->
-                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Engine
-                                Architecture
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Custom
-                                    2D Engine
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Direct
-                                    Screen-Space Rendering
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Dynamic
-                                    Shape Drawing
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Math &
-                                Simulation
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Convex
-                                    Polygon Collision
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Intersection
-                                    Resolution
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Real-Time
-                                    Debug Visualizers
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Heatmap
-                                    & Telemetry Tools
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                UI &
-                                Tooling
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Sprite
-                                    Sheet Systems
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Bitmap
-                                    Font Rendering
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Adaptive
-                                    Layout Logic
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-                <!-- Project Card: General Visual Test -->
-                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
-                    <div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">General Visual Tests</h3>
-                        <p class="text-sm font-mono text-slate-400 mt-1">Visual Test Simulations: Geometric Math Framework & Diagnostics</p>
-                    </div>
-
-                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        An interactive visual test application built from the ground up in a custom C++ engine to develop and validate reusable math, collision,
-                        and rendering systems. Designed and implemented test modes for vector operations, raycasts, nearest-point calculations, bounding-volume overlaps,
-                        convex polygon collision, coordinate transforms, and collision response, with real-time debug rendering and on-screen values that make 
-                        mathematical behavior and edge cases easier to inspect.
-                    </p>
-
-                    <div class="space-y-2">
-                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/GVT_2.png" alt="General Visual Tests Layout Capture 1" class="w-full h-full object-cover">
-                            </div>
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/GVT_1.png" alt="Buffer Swapping Diagnostics" class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Tech
-                                Stack
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Custom
-                                    Engine Architecture
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Standalone
-                                    Core
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Math &
-                                Simulations
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Intricate
-                                    Geometric Math
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Convex
-                                    Hull Overlaps
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Spatial
-                                    Collision Vectors
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Systems &
-                                Layouts
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    In-Engine
-                                    Diagnostics
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Custom
-                                    Formatting Engine
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Bitmap
-                                    Layout Diagnostics
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </section>
 
@@ -862,6 +858,38 @@
             </div>
 
             <div class="space-y-10">
+                <!-- Box Blitz -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl overflow-hidden shadow-sm">
+                    <div class="p-5 bg-slate-50 dark:bg-slate-900/40 border-b border-slate-200 dark:border-editor-borderDark flex justify-between items-center flex-wrap gap-2">
+                        <div>
+                            <span class="text-xs font-mono uppercase tracking-wider text-editor-emerald font-bold">TGP III &amp; IV</span>
+                            <h3 class="text-xl font-bold text-slate-950 dark:text-white">Box Blitz</h3>
+                        </div>
+                        <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 px-2 py-0.5 rounded">
+                            Gameplay Logic Programmer
+                        </span>
+                    </div>
+                    <div class="p-6 grid md:grid-cols-5 gap-6">
+                        <div class="md:col-span-3 space-y-4">
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                I led the objective system strike team and built the Blueprint framework for tracking objectives, advancing progression, and updating gameplay state. I built the supporting UI and connected level objectives to the save manager.
+                            </p>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                I implemented startup initialization and persistent saves for progression slots and graphics settings. I partnered with level design to trigger enemy encounters in a single persistent level based on player progression and level entry.
+                            </p>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                I wrote setup documentation for objectives and encounters, advised the team on Unreal Engine Data Layers, and coordinated gameplay priorities with the Software Development Lead.
+                            </p>
+                        </div>
+                        <div class="md:col-span-2 space-y-2">
+                            <p class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">May 2026–Present</p>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Unreal Engine 5.8, Blueprint, Common UI, UMG, Perforce (P4V), Miro, Jira, Confluence
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl overflow-hidden shadow-sm">
                     <div class="p-5 bg-slate-50 dark:bg-slate-900/40 border-b border-slate-200 dark:border-editor-borderDark flex justify-between items-center flex-wrap gap-2">
                         <div>
@@ -997,27 +1025,27 @@
             <div class="border-b border-slate-200 dark:border-editor-borderDark pb-4">
                 <h2 class="text-2xl font-bold font-mono tracking-wide uppercase flex items-center space-x-2">
                     <span class="w-3 h-3 bg-editor-amber shadow-[0_0_6px_rgba(255,209,0,0.6)]"></span>
-                    <span>Document Vault & Verification Archives</span>
+                    <span>Personal &amp; Vault</span>
                 </h2>
-                <p class="text-sm text-slate-500 mt-1">Direct communication assets, credentials, and digital resume indexes.</p>
+                <p class="text-sm text-slate-500 mt-1">Contact information, background, and résumé.</p>
             </div>
 
             <div class="grid md:grid-cols-5 gap-8">
 
                 <div class="md:col-span-2 space-y-6">
                     <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-5 space-y-4">
-                        <h3 class="font-mono text-xs font-bold text-slate-400 uppercase tracking-widest">Inquiry Routing</h3>
+                        <h3 class="font-mono text-xs font-bold text-slate-400 uppercase tracking-widest">Contact</h3>
 
                         <div class="space-y-3">
                             <a href="mailto:kenny.lee025@gmail.com"
                                class="block p-3 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-editor-borderDark hover:border-editor-cyan group transition-colors">
-                                <span class="text-[9px] font-mono text-slate-400 block uppercase tracking-wider">Direct Mail Node</span>
+                                <span class="text-[9px] font-mono text-slate-400 block uppercase tracking-wider">Email</span>
                                 <span class="text-xs font-semibold font-mono text-slate-800 dark:text-slate-200 group-hover:text-editor-cyan transition-colors">kenny.lee025@gmail.com</span>
                             </a>
 
                             <a href="https://www.linkedin.com/in/kenny-lee-332528258/" target="_blank" rel="noreferrer"
                                class="block p-3 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-editor-borderDark hover:border-editor-cyan group transition-colors">
-                                <span class="text-[9px] font-mono text-slate-400 block uppercase tracking-wider">LinkedIn Endpoint</span>
+                                <span class="text-[9px] font-mono text-slate-400 block uppercase tracking-wider">LinkedIn</span>
                                 <span class="text-xs font-semibold font-mono text-slate-800 dark:text-slate-200 group-hover:text-editor-cyan transition-colors">
                                     linkedin.com/in/kenny-lee-332528258
                                     ↗
@@ -1026,7 +1054,7 @@
 
                             <a href="https://github.com/KENNYLEE025/" target="_blank" rel="noreferrer"
                                class="block p-3 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-editor-borderDark hover:border-editor-cyan group transition-colors">
-                                <span class="text-[9px] font-mono text-slate-400 block uppercase tracking-wider">GitHub Endpoint</span>
+                                <span class="text-[9px] font-mono text-slate-400 block uppercase tracking-wider">GitHub</span>
                                 <span class="text-xs font-semibold font-mono text-slate-800 dark:text-slate-200 group-hover:text-editor-cyan transition-colors">
                                     github.com/KENNYLEE025
                                     ↗
@@ -1036,15 +1064,15 @@
                     </div>
 
                     <div class="p-5 bg-slate-100/60 dark:bg-slate-900/40 border border-slate-200 dark:border-editor-borderDark/60 rounded-xl space-y-3">
-                        <span class="text-[10px] font-mono text-slate-400 uppercase tracking-wider font-bold block">Targeting Matrix Profiles</span>
+                        <span class="text-[10px] font-mono text-slate-400 uppercase tracking-wider font-bold block">Areas of Interest</span>
                         <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                            Actively searching for introductory engineering roles within scalable workspace environments. Core engineering targets include:
+                            I’m looking for roles in game development.
                         </p>
                         <ul class="text-[11px] font-mono text-slate-500 space-y-1 pl-2 border-l border-slate-200 dark:border-slate-800">
-                            <li>• Tools Programmer Module</li>
-                            <li>• UI/UX Systems Integrator</li>
-                            <li>• Gameplay Systems Developer</li>
-                            <li>• Technical Designer Layer</li>
+                            <li>• Tools Programming</li>
+                            <li>• UI Programming</li>
+                            <li>• Gameplay Programming</li>
+                            <li>• Technical Design</li>
                         </ul>
                     </div>
                 </div>
@@ -1061,9 +1089,8 @@
 
                         <div class="space-y-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                             <p>
-                                I am a current Guildhall student pursuing a master’s degree in game design specializing in <strong class="text-slate-900 dark:text-white font-semibold">Software Development</strong> at Southern Methodist University (SMU). I
-                                have acquired my bachelor’s degree in computer science at the University of Texas at Dallas. My current work is focused on <strong class="text-slate-900 dark:text-white font-semibold">User Interfaces and Gameplay Systems</strong> with an emphasis on User
-                                Experience and accessibility.
+                                I’m pursuing a master’s in Interactive Technology with a specialization in <strong class="text-slate-900 dark:text-white font-semibold">Software Development</strong> at SMU Guildhall (Class of 2027).
+                                I earned my BS in Computer Science at The University of Texas at Dallas. I build <strong class="text-slate-900 dark:text-white font-semibold">gameplay systems, player-facing UI, and engine tools</strong> with an emphasis on usability and accessibility.
                             </p>
                             <p>
                                 Part of my passion to pursuing a dream of mine is inspired by two games that I have played throughout my life: <span class="text-editor-cyan font-medium">Geometry Dash</span> and <span class="text-editor-emerald font-medium">Minecraft</span>.
@@ -1082,7 +1109,7 @@
                     <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl overflow-hidden shadow-sm">
                         <div class="p-4 bg-slate-50 dark:bg-slate-900/40 border-b border-slate-200 dark:border-editor-borderDark flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                             <span class="font-mono text-xs font-bold text-slate-500 uppercase tracking-wide">
-                                Document Core: Kenny Lee Resume
+                                Kenny Lee’s Résumé
                             </span>
 
                             <div class="flex flex-wrap items-center gap-3">
@@ -1090,13 +1117,13 @@
                                    target="_blank"
                                    rel="noopener noreferrer"
                                    class="text-[11px] font-mono font-bold text-editor-cyan hover:underline">
-                                    Open Resume PDF ↗
+                                    Open Résumé PDF ↗
                                 </a>
 
                                 <a href="files/KL_Resume.pdf"
                                    download="Kenny_Lee_Resume.pdf"
                                    class="text-[11px] font-mono font-bold text-editor-amber hover:underline">
-                                    Download Resume PDF
+                                    Download Résumé PDF
                                 </a>
                             </div>
                         </div>
@@ -1146,6 +1173,14 @@
                                                 Builds systems with attention to usability, input flow, visual feedback, progression clarity, accessibility, and readability.
                                             </p>
                                         </article>
+                                        <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
+                                            <h5 class="text-sm font-semibold text-slate-900 dark:text-white">
+                                                Adaptable and Feedback-Driven
+                                            </h5>
+                                            <p class="mt-1 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                                                Adapts to new engines and workflows across Unreal Engine, custom C++ development, Unity, and Java multiplayer systems.
+                                            </p>
+                                        </article>
                                     </div>
                                 </section>
 
@@ -1158,8 +1193,24 @@
                                     <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
                                         <div class="flex flex-wrap items-start justify-between gap-2">
                                             <div>
+                                                <h5 class="font-semibold text-sm text-slate-900 dark:text-white">Box Blitz (TGP III &amp; IV) — Gameplay Logic Programmer</h5>
+                                                <p class="text-[11px] text-slate-500 dark:text-slate-400">Unreal Engine 5.8, Blueprint, Common UI, UMG, Perforce (P4V), Miro, Jira, Confluence</p>
+                                            </div>
+                                            <span class="text-[10px] font-mono text-slate-400">May 2026–Present</span>
+                                        </div>
+                                        <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
+                                            <li>Led the objective system strike team and built the framework for objective tracking, progression, and gameplay state. Connected levels and objectives to the save manager.</li>
+                                            <li>Built the supporting objective UI, persistent player progression slots and graphics settings, and startup initialization for gameplay, saves, and UI.</li>
+                                            <li>Partnered with level design to trigger encounters and enemy spawning based on progression and level entry in a single persistent level.</li>
+                                            <li>Wrote technical and designer documentation, advised the team on Unreal Engine Data Layers, and coordinated gameplay priorities with the Software Development Lead.</li>
+                                        </ul>
+                                    </article>
+
+                                    <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
+                                        <div class="flex flex-wrap items-start justify-between gap-2">
+                                            <div>
                                                 <h5 class="font-semibold text-sm text-slate-900 dark:text-white">
-                                                    HamsterBallin’ - User Interface Programmer
+                                                    HamsterBallin’ (TGP II) — UI Programmer
                                                 </h5>
                                                 <p class="text-[11px] text-slate-500 dark:text-slate-400">
                                                     Unreal Engine 5.7.1-5.7.4, Blueprint, Common UI, UMG, Perforce, Miro, Jira
@@ -1182,7 +1233,7 @@
                                         <div class="flex flex-wrap items-start justify-between gap-2">
                                             <div>
                                                 <h5 class="font-semibold text-sm text-slate-900 dark:text-white">
-                                                    ArachNOT - Gameplay + UX Programmer
+                                                    ArachNOT (TGP I) — Gameplay + UX Programmer
                                                 </h5>
                                                 <p class="text-[11px] text-slate-500 dark:text-slate-400">
                                                     Unity, C#, Visual Studio 2022, Perforce
@@ -1196,7 +1247,7 @@
                                         <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
                                             <li>Designed and implemented the player controller with physics movement, collision handling, animation states, and responsive input.</li>
                                             <li>Built crates, moving platforms, pressure-pad gates, and screen-fade transitions for puzzle progression.</li>
-                                            <li>Contributed gameplay polish and iteration within a four-person production team.</li>
+                                            <li>Contributed gameplay polish within a four-person team over three months and documented beta feedback on controls, gameplay, and visual clarity.</li>
                                         </ul>
                                     </article>
 
@@ -1231,30 +1282,72 @@
 
                                     <div class="grid md:grid-cols-2 gap-3">
                                         <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
-                                            <h5 class="font-semibold text-sm text-slate-900 dark:text-white">
-                                                In-Engine Debugging & Geometry Tools
-                                            </h5>
-                                            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
-                                                C++, Custom Game Engine, Visual Studio 2022, Perforce
-                                            </p>
+                                            <div class="flex flex-wrap items-start justify-between gap-2">
+                                                <div>
+                                                    <h5 class="font-semibold text-sm text-slate-900 dark:text-white">SimpleMiner — Voxel Engine &amp; World Editor</h5>
+                                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">C++, DirectX 11, Dear ImGui, XML, Perforce (P4V)</p>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-slate-400">Aug 2026–Present</span>
+                                            </div>
                                             <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
-                                                <li>Built extensible visual debugging tools for nearest-point, convex-polygon, and raycast tests.</li>
-                                                <li>Created interactive geometry manipulation, numeric inspection, and real-time edge-case validation.</li>
-                                                <li>Developed sprite, bitmap-font, text-layout, animation, and heatmap support systems.</li>
+                                                <li>Built a chunk-streamed voxel world. Background jobs handle terrain generation and chunk I/O, loads are prioritized by player distance, and visible-face mesh rebuilds are capped at two per frame.</li>
+                                                <li>Built seeded terrain and biomes, a dockable editor with separate world and selection viewports, and live clipboard previews.</li>
+                                                <li>Added XML schematic import and export and a 50-operation undo/redo history with conflict detection and rollback.</li>
                                             </ul>
                                         </article>
 
                                         <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
-                                            <h5 class="font-semibold text-sm text-slate-900 dark:text-white">
-                                                QuantumParkour - Minecraft Server Plugin
-                                            </h5>
-                                            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
-                                                Java, Gradle, Bukkit/Paper API, SQL, GitHub Actions
-                                            </p>
+                                            <div class="flex flex-wrap items-start justify-between gap-2">
+                                                <div>
+                                                    <h5 class="font-semibold text-sm text-slate-900 dark:text-white">Doomenstein</h5>
+                                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">C++, Custom Game Engine, Visual Studio 2022, XML, Perforce (P4V), DirectX 11</p>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-slate-400">Jan–May 2026</span>
+                                            </div>
                                             <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
-                                                <li>Developed parkour creation, checkpoints, block events, player statistics, configuration, and database persistence.</li>
-                                                <li>Added Gradle builds and a GitHub Actions pipeline for validation and repeatable artifact publishing.</li>
-                                                <li>Documented installation, configuration, commands, troubleshooting, and contribution workflows.</li>
+                                                <li>Built XML- and image-driven maps, raycast and collision tests, data-driven enemy AI, and debug actor possession.</li>
+                                                <li>Added animated billboard sprites, positional audio, split-screen multiplayer, elimination objectives, and a persistent top-10 leaderboard.</li>
+                                            </ul>
+                                        </article>
+
+                                        <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
+                                            <div class="flex flex-wrap items-start justify-between gap-2">
+                                                <div>
+                                                    <h5 class="font-semibold text-sm text-slate-900 dark:text-white">Starship</h5>
+                                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">C++, Custom Game Engine, Visual Studio 2022, Perforce (P4V), OpenGL</p>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-slate-400">Aug–Oct 2025</span>
+                                            </div>
+                                            <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
+                                                <li>Built a 2D shooter with physics, collisions, entity management, and developer debug tools.</li>
+                                                <li>Added controller input, wave progression, an attract mode, audio, and screen shake.</li>
+                                            </ul>
+                                        </article>
+
+                                        <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
+                                            <div class="flex flex-wrap items-start justify-between gap-2">
+                                                <div>
+                                                    <h5 class="font-semibold text-sm text-slate-900 dark:text-white">QuantumParkour — Minecraft Server Plugin</h5>
+                                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Java, Gradle, Bukkit/Paper API, SQL, GitHub Actions</p>
+                                                </div>
+                                            </div>
+                                            <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
+                                                <li>Built parkour level creation, checkpoints, block events, statistics, and database persistence.</li>
+                                                <li>Used Gradle and GitHub Actions to validate builds and publish artifacts. Documented server setup and maintenance.</li>
+                                            </ul>
+                                        </article>
+
+                                        <article class="p-3 rounded-lg border border-slate-200 dark:border-editor-borderDark">
+                                            <div class="flex flex-wrap items-start justify-between gap-2">
+                                                <div>
+                                                    <h5 class="font-semibold text-sm text-slate-900 dark:text-white">In-Engine Debugging &amp; Geometry Tools</h5>
+                                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">C++, Custom Game Engine, Visual Studio 2022, Perforce (P4V)</p>
+                                                </div>
+                                                <span class="text-[10px] font-mono text-slate-400">Oct 2025–Present</span>
+                                            </div>
+                                            <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
+                                                <li>Built real-time visual tests for nearest-point queries, convex polygon checks, and raycasts.</li>
+                                                <li>Developed sprite animation, bitmap-font layout and overflow handling, and tile-based heatmaps.</li>
                                             </ul>
                                         </article>
                                     </div>
@@ -1270,10 +1363,10 @@
                                         <div class="flex flex-wrap items-start justify-between gap-2">
                                             <div>
                                                 <h5 class="font-semibold text-sm text-slate-900 dark:text-white">
-                                                    Renatus Network - QA Tester & Level Design Contributor
+                                                    Renatus Network – Project Momentum — QA Tester &amp; Level Design Contributor
                                                 </h5>
                                                 <p class="text-[11px] text-slate-500 dark:text-slate-400">
-                                                    Java, Gradle, SQL, GitHub, Miro, Minecraft
+                                                    Java, Gradle, SQL, GitHub, Miro, Minecraft 1.8.9–26.2
                                                 </p>
                                             </div>
                                             <span class="text-[10px] font-mono text-slate-400">
@@ -1282,9 +1375,9 @@
                                         </div>
 
                                         <ul class="mt-2 space-y-1 text-xs text-slate-700 dark:text-slate-300 list-disc pl-4">
-                                            <li>Provided QA and gameplay feedback across multiplayer parkour modes.</li>
-                                            <li>Tested backend systems, balanced competitive mechanics, and evaluated player-facing clarity.</li>
-                                            <li>Designed and tested 14-level parkour progression with difficulty, visual theming, and flow considerations.</li>
+                                            <li>Supported a launch that tripled the player base within 36 hours.</li>
+                                            <li>Tested multiplayer parkour modes, helped balance Black Market perks, and tuned Elo ratings for timed duels.</li>
+                                            <li>Designed and tested 14 levels of parkour progression, introducing jump mechanics and refining difficulty, visual theming, and level flow.</li>
                                         </ul>
                                     </article>
                                 </section>
@@ -1300,7 +1393,7 @@
                                             Southern Methodist University - SMU Guildhall
                                         </p>
                                         <p class="text-xs text-slate-700 dark:text-slate-300">
-                                            Master’s Degree in Interactive Technology - Software Development, Class of 2027
+                                            Master’s in Interactive Technology, Software Development · Class of 2027 (in progress)
                                         </p>
 
                                         <p class="text-sm font-semibold text-slate-900 dark:text-white mt-3">
@@ -1316,22 +1409,32 @@
                                             Technical Skills
                                         </h4>
 
-                                        <div class="flex flex-wrap gap-1.5">
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">C#</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">C++</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Java</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Python</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">SQL</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Unreal Engine</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Unity</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">UMG</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Common UI</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Blueprint</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Perforce</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">GitHub</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Jira</span>
-                                            <span class="px-2 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark">Miro</span>
-                                        </div>
+                                        <dl class="space-y-2 text-xs text-slate-700 dark:text-slate-300">
+                                            <div>
+                                                <dt class="font-semibold text-slate-900 dark:text-white">Programming Languages</dt>
+                                                <dd>C++, C#, Java, Python, SQL</dd>
+                                            </div>
+                                            <div>
+                                                <dt class="font-semibold text-slate-900 dark:text-white">Game Development</dt>
+                                                <dd>Unreal Engine 5, Blueprint, Common UI, UMG, Unity</dd>
+                                            </div>
+                                            <div>
+                                                <dt class="font-semibold text-slate-900 dark:text-white">Data &amp; Configuration</dt>
+                                                <dd>JSON, XML, YAML, SQLite, MySQL</dd>
+                                            </div>
+                                            <div>
+                                                <dt class="font-semibold text-slate-900 dark:text-white">Version Control &amp; Production</dt>
+                                                <dd>Perforce (P4V), Git, GitHub, Jira, Miro, Agile, Scrum</dd>
+                                            </div>
+                                            <div>
+                                                <dt class="font-semibold text-slate-900 dark:text-white">Development Tools</dt>
+                                                <dd>Visual Studio 2022, VS Code, IntelliJ IDEA, PyCharm, RenderDoc, Maven, Gradle</dd>
+                                            </div>
+                                            <div>
+                                                <dt class="font-semibold text-slate-900 dark:text-white">Creative Production</dt>
+                                                <dd>OBS Studio, FL Studio, DaVinci Resolve 20</dd>
+                                            </div>
+                                        </dl>
                                     </div>
                                 </section>
                             </div>
