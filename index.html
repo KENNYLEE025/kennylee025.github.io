@@ -410,7 +410,10 @@
                 <!-- Project Card: SimpleMiner -->
                 <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
                     <div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">SimpleMiner — Voxel Engine &amp; World Editor</h3>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">SimpleMiner — Voxel Engine &amp; World Editor</h3>
+                            <span class="px-2 py-0.5 text-[10px] font-mono bg-cyan-50 dark:bg-cyan-950/40 text-cyan-600 dark:text-cyan-400 border border-cyan-200 dark:border-cyan-800/40 rounded">WIP</span>
+                        </div>
                         <p class="text-sm font-mono text-slate-400 mt-1">Aug 2026–Present</p>
                     </div>
 
@@ -420,7 +423,21 @@
                         <li>Built a dockable editor with world and selection viewports, shape brushes, and a block inspector. An independent selection camera lets designers preview edits before committing or reverting them.</li>
                         <li>Added live clipboard previews with rotation, mirroring, and biome-based block replacement. XML schematic import and export preserves block variants and metadata.</li>
                         <li>Implemented a 50-operation undo/redo history for block and biome edits with conflict detection and rollback on failed writes.</li>
+                        <li>SimpleMiner is also my SMU Guildhall graduate thesis artifact. It explores how level designers can use procedural brushes and previews to safely edit large voxel structures in an isolated workspace.</li>
+                        <li>The evaluation plan compares direct editing with the workspace and brush workflow in guided authoring tasks. It measures brush and preview latency, chunk mesh rebuild time, and undo/redo memory as edit sizes increase.</li>
                     </ul>
+
+                    <div class="space-y-2">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/SimpleMiner_World_Capture.png" alt="Placeholder for a SimpleMiner voxel world and terrain screenshot" width="960" height="540" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/SimpleMiner_Editor_Capture.png" alt="Placeholder for a SimpleMiner world editor and brush tools screenshot" width="960" height="540" loading="lazy" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
                         <div>
@@ -456,26 +473,87 @@
                 </div>
 
                 <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-                <!-- Project Card: Graduate Thesis -->
+                <!-- Project Card: GeoDash -->
                 <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
                     <div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">Graduate Thesis — Non-Destructive Voxel Editing</h3>
-                        <p class="text-sm font-mono text-slate-400 mt-1">SMU Guildhall</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">GeoDash</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">GeoDash: Simple 2D Rhythmic Platformer</p>
                     </div>
 
-                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <li>My thesis explores how level designers can use procedural brushes and previews to edit large voxel structures in an isolated workspace. Designers can review or discard changes before committing them to the world.</li>
-                        <li>The evaluation plan compares direct editing with the workspace and brush workflow in guided authoring tasks. It measures brush and preview latency, chunk mesh rebuild time, and undo/redo memory as edit sizes increase.</li>
-                    </ul>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        A 2D platformer and level editor inspired by Geometry Dash, built from the ground up as a solo development project. 
+                        Designed and implemented custom collision detection, physics systems, grid-based level editing, object snapping, and 
+                        coordinate mapping to recreate responsive gameplay while providing an extensible foundation for new mechanics.
+                    </p>
+
+                    <div class="space-y-2">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="aspect-video bg-slate-100 dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark flex flex-col items-center justify-center p-4 text-center">
+                                <img src="images/GeoDash_2.gif" alt="GeoDash Gameplay Frame Capture 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-video bg-slate-100 dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark flex flex-col items-center justify-center p-4 text-center">
+                                <img src="images/GeoDash_1.png" alt="GeoDash Gameplay Frame Capture 1" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
                         <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Research Focus</span>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
+                                Tech
+                                Stack
+                            </span>
                             <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Isolated Editing Workspace</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Procedural Brushes</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Edit Previews</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Reversible Operations</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Custom
+                                    Engine
+                                </span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    XML
+                                    Data Storage
+                                </span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
+                                Core
+                                Frameworks
+                            </span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Rhythm
+                                    Framework
+                                </span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Menu
+                                    Navigation
+                                </span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Developer
+                                    Debugger Functionality
+                                </span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
+                                Systems &
+                                Physics
+                            </span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Physics
+                                    Ticks
+                                </span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Rigid
+                                    Collision/Response
+                                </span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
+                                    Hitbox
+                                    Visualizer
+                                </span>
                             </div>
                         </div>
                     </div>
@@ -600,6 +678,64 @@
                 </div>
 
                 <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+                <!-- Project Card: General Visual Test -->
+                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">In-Engine Debugging &amp; Geometry Tools</h3>
+                        <p class="text-sm font-mono text-slate-400 mt-1">Oct 2025–Present</p>
+                    </div>
+
+                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <li>Built interactive visual tests for nearest-point queries, convex polygon checks, and raycast intersections in a custom C++ engine. Dear ImGui controls let developers adjust test geometry, inspect numerical results, and validate edge cases as the visualization updates.</li>
+                        <li>Developed reusable sprite sheet and animation systems, bitmap-font text layout with shrink-to-fit and overflow handling, and tile-based heatmaps.</li>
+                    </ul>
+
+                    <div class="space-y-2">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/GVT_2.png" alt="General Visual Tests Layout Capture 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
+                                <img src="images/GVT_1.png" alt="Buffer Swapping Diagnostics" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Custom Game Engine</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Dear ImGui</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Visual Studio 2022</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Perforce (P4V)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Geometry Tests</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Nearest-Point Queries</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Convex Polygon Tests</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Raycast Intersections</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Rendering &amp; UI</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Sprite Sheets and Animation</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Bitmap Fonts</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Text Layout</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">ImGui Debug Panels</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Interactive Test Controls</span>
+                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Tile-Based Heatmaps</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
                 <!-- Project Card: QuantumParkour -->
                 <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
                     <div>
@@ -638,151 +774,6 @@
                                 <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Versioned JARs</span>
                                 <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Automated Validation</span>
                                 <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Build Artifacts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-                <!-- Project Card: General Visual Test -->
-                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
-                    <div>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white">In-Engine Debugging &amp; Geometry Tools</h3>
-                        <p class="text-sm font-mono text-slate-400 mt-1">Oct 2025–Present</p>
-                    </div>
-
-                    <ul class="space-y-2 pl-5 list-disc text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <li>Built interactive visual tests for nearest-point queries, convex polygon checks, and raycast intersections in a custom C++ engine. The tools let developers manipulate geometry, inspect numerical results, and validate edge cases in real time.</li>
-                        <li>Developed reusable sprite sheet and animation systems, bitmap-font text layout with shrink-to-fit and overflow handling, and tile-based heatmaps.</li>
-                    </ul>
-
-                    <div class="space-y-2">
-                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/GVT_2.png" alt="General Visual Tests Layout Capture 1" class="w-full h-full object-cover">
-                            </div>
-                            <div class="aspect-video bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark overflow-hidden shadow-inner">
-                                <img src="images/GVT_1.png" alt="Buffer Swapping Diagnostics" class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Tech Stack</span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Custom Game Engine</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Visual Studio 2022</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Perforce (P4V)</span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Geometry Tests</span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Nearest-Point Queries</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Convex Polygon Tests</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Raycast Intersections</span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">Rendering &amp; UI</span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Sprite Sheets and Animation</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Bitmap Fonts</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Text Layout</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">Tile-Based Heatmaps</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-                <!-- Project Card: GeoDash -->
-                <div class="bg-white dark:bg-editor-cardDark border border-slate-200 dark:border-editor-borderDark rounded-xl p-6 shadow-sm space-y-6">
-                    <div>
-                        <div class="flex items-center space-x-2">
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">GeoDash - DFS (Work in Progress)</h3>
-                            <span class="px-2 py-0.5 text-[10px] font-mono bg-cyan-50 dark:bg-cyan-950/40 text-cyan-600 dark:text-cyan-400 border border-cyan-200 dark:border-cyan-800/40 rounded">WIP</span>
-                        </div>
-                        <p class="text-sm font-mono text-slate-400 mt-1">GeoDash: Simple 2D Rhythmic Platformer</p>
-                    </div>
-
-                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        A 2D platformer and level editor inspired by Geometry Dash, built from the ground up as a solo development project. 
-                        Designed and implemented custom collision detection, physics systems, grid-based level editing, object snapping, and 
-                        coordinate mapping to recreate responsive gameplay while providing an extensible foundation for new mechanics.
-                    </p>
-
-                    <div class="space-y-2">
-                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400">[ Sandbox System Capture ]</h4>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="aspect-video bg-slate-100 dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark flex flex-col items-center justify-center p-4 text-center">
-                                <img src="images/GeoDash_2.gif" alt="GeoDash Gameplay Frame Capture 1" class="w-full h-full object-cover">
-                            </div>
-                            <div class="aspect-video bg-slate-100 dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-editor-borderDark flex flex-col items-center justify-center p-4 text-center">
-                                <img src="images/GeoDash_1.png" alt="GeoDash Gameplay Frame Capture 1" class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="space-y-4 pt-2 border-t border-slate-100 dark:border-editor-borderDark/40">
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Tech
-                                Stack
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">C++</span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Custom
-                                    Engine
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    XML
-                                    Data Storage
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Core
-                                Frameworks
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Rhythm
-                                    Framework
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Menu
-                                    Navigation
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Developer
-                                    Debugger Functionality
-                                </span>
-                            </div>
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-mono font-bold tracking-wider text-slate-400 dark:text-slate-500 uppercase block mb-1.5">
-                                Systems &
-                                Physics
-                            </span>
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Physics
-                                    Ticks
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Rigid
-                                    Collision/Response
-                                </span>
-                                <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-editor-borderDark text-slate-700 dark:text-slate-300">
-                                    Hitbox
-                                    Visualizer
-                                </span>
                             </div>
                         </div>
                     </div>
